@@ -1,0 +1,26 @@
+{
+  "name": "TripMate – IV Trip Companion",
+  "short_name": "TripMate",
+  "description": "Your complete college Industrial Visit companion for itinerary, attendance, destination guides, food spots, maps, and memories.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F8F7F2",
+  "theme_color": "#174C3C",
+  "categories": ["travel", "education", "lifestyle"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
